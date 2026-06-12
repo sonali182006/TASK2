@@ -1,0 +1,23 @@
+PS C:\Users\swathi\task2> & "C:/Program Files/Python314/python3.14t.exe" c:/Users/swathi/task2/bmi.py
+
+Enter your weight in kg: 60
+Enter your height in meters: 158
+24.034609838166958
+PS C:\Users\swathi\task2> & "C:/Program Files/Python314/python3.14t.exe" c:/Users/swathi/task2/bmi.py
+
+Enter your weight in kg: 50
+Enter your height in meters: 150
+22.22222222222222
+You are Healthy
+PS C:\Users\swathi\task2> & "C:/Program Files/Python314/python3.14t.exe" c:/Users/swathi/task2/bmi.py
+
+Enter your weight in kg: 40
+Enter your height in meters: 170
+13.84083044982699
+You are severely underweight
+PS C:\Users\swathi\task2> & "C:/Program Files/Python314/python3.14t.exe" c:/Users/swathi/task2/bmi.py
+
+Enter your weight in kg: 90
+Enter your height in meters: 150
+40.0
+You are Obese
